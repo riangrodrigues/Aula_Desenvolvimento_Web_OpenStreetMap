@@ -1,70 +1,47 @@
-# Getting Started with Create React App
+# Mapa da UniRV (Bloco 1)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+> Aplicação React criada com Create React App + React Leaflet para visualizar o Bloco 1 da Universidade de Rio Verde (UniRV) usando dados do OpenStreetMap.
 
-## Available Scripts
+## ✨ Funcionalidades
 
-In the project directory, you can run:
+- Mapa interativo do Leaflet renderizado dentro do React (`react-leaflet`).
+- Centro fixo nas coordenadas aproximadas do Bloco 1 (`[-17.2798, -50.9135]`).
+- Marcador visual destacando o ponto de referência.
+- Seletor de camadas com diferentes estilos (OSM France, OSM padrão, Carto Voyager, Esri Imagery) e overlay HOT para ruas secundárias.
+- Layout minimalista em tela cheia, com controles de zoom e escala pensados para navegação rápida.
 
-### `npm start`
+## 🗺️ Coordenadas utilizadas
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+| Local | Latitude | Longitude |
+| --- | --- | --- |
+| UniRV - Bloco 1 | `-17.2798` | `-50.9135` |
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🚀 Como rodar
 
-### `npm test`
+```bash
+git clone <repo>
+cd meu-mapa-unirv
+npm install
+npm start
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Abra [http://localhost:3000](http://localhost:3000) para visualizar o mapa.
 
-### `npm run build`
+### Scripts disponíveis
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- `npm start` – modo desenvolvimento com recarregamento automático.
+- `npm test` – executa a suíte de testes (utilize `-- --watchAll=false` para rodar uma vez).
+- `npm run build` – gera os arquivos otimizados para produção.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 🧱 Stack
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- [React](https://react.dev/) com Create React App.
+- [Leaflet](https://leafletjs.com/) para renderização do mapa.
+- [React Leaflet](https://react-leaflet.js.org/) para os componentes declarativos.
+- Estilização em CSS puro.
 
-### `npm run eject`
+> Dica: o CSS do Leaflet (`import 'leaflet/dist/leaflet.css'`) é importado diretamente em `src/index.js`, garantindo que o mapa seja renderizado corretamente.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## 📄 Licença
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Projeto educacional. Utilize e adapte conforme necessário.
