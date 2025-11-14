@@ -5,7 +5,7 @@
 ## ✨ Funcionalidades
 
 - Mapa interativo do Leaflet renderizado dentro do React (`react-leaflet`).
-- Centro fixo nas coordenadas aproximadas do Bloco 1 (`[-17.2798, -50.9135]`).
+- Centro fixo nas coordenadas aproximadas do Bloco 1 (`[-17.78623672878761, -50.96216039023412]`).
 - Marcador visual destacando o ponto de referência.
 - Seletor de camadas com diferentes estilos (OSM France, OSM padrão, Carto Voyager, Esri Imagery) e overlay HOT para ruas secundárias.
 - Layout minimalista em tela cheia, com controles de zoom e escala pensados para navegação rápida.
@@ -14,13 +14,13 @@
 
 | Local | Latitude | Longitude |
 | --- | --- | --- |
-| UniRV - Bloco 1 | `-17.2798` | `-50.9135` |
+| UniRV - Bloco 1 | `-17.78623672878761` | `-50.96216039023412` |
 
 ## 🚀 Como rodar
 
 ```bash
-git clone <repo>
-cd meu-mapa-unirv
+git clone https://github.com/riangrodrigues/Aula_Desenvolvimento_Web_OpenStreetMap.git
+cd Aula_Desenvolvimento_Web_OpenStreetMap/meu-mapa-unirv
 npm install
 npm start
 ```
